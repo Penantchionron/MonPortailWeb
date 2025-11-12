@@ -1,0 +1,168 @@
+/* ==========================================================
+   🌈 MODERN UI FOR TECHNEWS BLOG
+   Inspired by American tech & lifestyle blogs
+   Author: ChatGPT x CAMARA
+   ========================================================== */
+
+/* -------------------- BASE -------------------- */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f8f9fb;
+    color: #1f2937;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+a:hover {
+    text-decoration: none;
+}
+
+/* -------------------- SECTION TITLES -------------------- */
+.section-title h4 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #6C63FF, #FF6B6B);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.section-title a {
+    color: #6C63FF;
+    font-weight: 600;
+}
+.section-title a:hover {
+    color: #FF6B6B;
+}
+
+/* -------------------- NAVBAR -------------------- */
+nav.navbar, .bg-dark {
+    background: linear-gradient(90deg, #0f172a, #1e293b) !important;
+}
+.navbar a, .bg-dark a {
+    color: #f8fafc !important;
+}
+.navbar a:hover {
+    color: #38bdf8 !important;
+}
+
+/* -------------------- BREAKING NEWS -------------------- */
+.bg-info.text-dark {
+    background: linear-gradient(90deg, #6C63FF, #FF6B6B) !important;
+    color: white !important;
+    border-radius: 50px 0 0 50px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.tranding-carousel a {
+    color: #e5e7eb;
+}
+.tranding-carousel a:hover {
+    color: #38bdf8;
+}
+
+/* -------------------- ARTICLE CARDS -------------------- */
+.position-relative {
+    border-radius: 18px;
+    overflow: hidden;
+    border: none !important;
+    transition: all 0.4s ease;
+}
+.position-relative:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.12);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.75) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    transition: all 0.4s ease;
+}
+.position-relative:hover .overlay {
+    background: linear-gradient(180deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.9) 100%);
+}
+
+/* -------------------- BADGES -------------------- */
+.badge-info {
+    background: linear-gradient(90deg, #00C9A7, #007BFF);
+    color: #fff !important;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* -------------------- TEXT COLORS -------------------- */
+.text-secondary {
+    color: #475569 !important;
+}
+.text-secondary:hover {
+    color: #6C63FF !important;
+}
+
+/* -------------------- BUTTONS -------------------- */
+.btn-modern {
+    background: linear-gradient(90deg, #6C63FF, #FF6B6B);
+    color: #fff !important;
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-modern:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(108,99,255,0.3);
+}
+
+/* -------------------- FEATURED NEWS -------------------- */
+.news-carousel .position-relative img {
+    transition: transform 0.4s ease;
+}
+.news-carousel .position-relative:hover img {
+    transform: scale(1.1);
+}
+
+/* -------------------- CATEGORY SECTION -------------------- */
+.section-title {
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #6C63FF;
+    padding-left: 10px;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+    background: linear-gradient(90deg, #0f172a, #1e293b);
+    color: #e2e8f0;
+    padding: 40px 0;
+}
+footer a {
+    color: #94a3b8;
+}
+footer a:hover {
+    color: #38bdf8;
+}
+
+/* -------------------- ANIMATIONS -------------------- */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Smooth everything */
+* {
+    transition: all 0.3s ease;
+}
